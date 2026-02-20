@@ -39,3 +39,11 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# PWA build artifacts (generated)
+public/sw.js
+public/workbox-*.js
+
+# PWA build artifacts (generated)
+public/sw.js
+public/workbox-*.js
